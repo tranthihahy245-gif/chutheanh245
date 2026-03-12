@@ -1,0 +1,16 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="320" rx="30" fill="#F9FCFF"/>
+  <path d="M126 44H194" stroke="#28527A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M109 34C117 22 129 16 144 16H176C191 16 203 22 211 34" stroke="#5E90DB" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="160" cy="172" r="96" fill="#FFFFFF" stroke="#D7E6F7" stroke-width="8"/>
+  <circle cx="160" cy="172" r="74" fill="#FFF4CF"/>
+  <path d="M160 106V174L204 201" stroke="#D75454" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="160" cy="172" r="10" fill="#D75454"/>
+  <path d="M160 72V88" stroke="#5E90DB" stroke-width="6" stroke-linecap="round"/>
+  <path d="M160 256V272" stroke="#5E90DB" stroke-width="6" stroke-linecap="round"/>
+  <path d="M68 172H84" stroke="#5E90DB" stroke-width="6" stroke-linecap="round"/>
+  <path d="M236 172H252" stroke="#5E90DB" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="92" cy="102" r="10" fill="#7DBA74"/>
+  <circle cx="228" cy="102" r="10" fill="#7DBA74"/>
+  <path d="M98 252C117 268 137 276 160 276C183 276 203 268 222 252" stroke="#7DBA74" stroke-width="8" stroke-linecap="round"/>
+</svg>

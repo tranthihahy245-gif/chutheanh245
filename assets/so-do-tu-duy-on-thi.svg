@@ -1,0 +1,30 @@
+<svg width="900" height="600" viewBox="0 0 900 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="600" rx="40" fill="#FAFCFF"/>
+  <circle cx="450" cy="300" r="88" fill="#FFF6D8" stroke="#F0C65F" stroke-width="6"/>
+  <text x="450" y="292" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#7A6117">Kế hoạch</text>
+  <text x="450" y="334" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#7A6117">ôn thi</text>
+  <path d="M377 254C312 207 246 176 158 154" stroke="#5E9BE8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M371 344C312 397 256 432 162 458" stroke="#76B87A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M524 252C591 207 654 178 744 154" stroke="#F19A4A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M532 346C600 397 660 430 748 452" stroke="#A68CF6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M450 212C450 156 450 118 450 74" stroke="#F38C8C" stroke-width="8" stroke-linecap="round"/>
+  <path d="M450 388C450 438 450 472 450 520" stroke="#5DB7B3" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="Arial" font-weight="700" font-size="26">
+    <circle cx="120" cy="144" r="56" fill="#E9F4FF" stroke="#5E9BE8" stroke-width="5"/>
+    <text x="120" y="138" text-anchor="middle" fill="#2E6DB5">Môn</text>
+    <text x="120" y="170" text-anchor="middle" fill="#2E6DB5">trọng tâm</text>
+    <circle cx="120" cy="468" r="56" fill="#ECFAEE" stroke="#76B87A" stroke-width="5"/>
+    <text x="120" y="462" text-anchor="middle" fill="#3D7D45">Lịch</text>
+    <text x="120" y="494" text-anchor="middle" fill="#3D7D45">ôn tập</text>
+    <circle cx="780" cy="144" r="60" fill="#FFF0E3" stroke="#F19A4A" stroke-width="5"/>
+    <text x="780" y="138" text-anchor="middle" fill="#A35C19">Dạng</text>
+    <text x="780" y="170" text-anchor="middle" fill="#A35C19">bài tập</text>
+    <circle cx="780" cy="462" r="60" fill="#F2ECFF" stroke="#A68CF6" stroke-width="5"/>
+    <text x="780" y="456" text-anchor="middle" fill="#6A58A5">Mẹo</text>
+    <text x="780" y="488" text-anchor="middle" fill="#6A58A5">ghi nhớ</text>
+    <circle cx="450" cy="52" r="44" fill="#FEEAEA" stroke="#F38C8C" stroke-width="5"/>
+    <text x="450" y="58" text-anchor="middle" fill="#B64F4F">Mục tiêu</text>
+    <circle cx="450" cy="548" r="44" fill="#E5FBFA" stroke="#5DB7B3" stroke-width="5"/>
+    <text x="450" y="554" text-anchor="middle" fill="#327C78">Đánh giá</text>
+  </g>
+</svg>

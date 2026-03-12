@@ -1,0 +1,22 @@
+<svg width="420" height="320" viewBox="0 0 420 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="320" rx="30" fill="#F9FCFF"/>
+  <circle cx="210" cy="160" r="52" fill="#FFF4CF" stroke="#F1C95B" stroke-width="4"/>
+  <text x="210" y="154" text-anchor="middle" font-family="Inter, Arial" font-weight="700" font-size="20" fill="#6F5A15">Học tập</text>
+  <text x="210" y="178" text-anchor="middle" font-family="Inter, Arial" font-weight="600" font-size="16" fill="#6F5A15">hiệu quả</text>
+  <path d="M160 130C120 95 91 92 60 93" stroke="#5E9BE8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M170 188C130 215 110 239 85 264" stroke="#76B87A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M256 129C301 95 328 92 360 93" stroke="#F0B94F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M252 192C301 214 325 235 350 261" stroke="#B089F8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M209 108C209 79 209 65 209 40" stroke="#FF8A8A" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="55" cy="93" r="32" fill="#E8F4FF" stroke="#5E9BE8" stroke-width="4"/>
+  <text x="55" y="98" text-anchor="middle" font-family="Inter, Arial" font-weight="700" font-size="16" fill="#2E6DB5">Mục tiêu</text>
+  <circle cx="76" cy="266" r="34" fill="#EBFAEE" stroke="#76B87A" stroke-width="4"/>
+  <text x="76" y="271" text-anchor="middle" font-family="Inter, Arial" font-weight="700" font-size="16" fill="#3E7F45">Ôn tập</text>
+  <circle cx="365" cy="93" r="34" fill="#FFF4DB" stroke="#F0B94F" stroke-width="4"/>
+  <text x="365" y="98" text-anchor="middle" font-family="Inter, Arial" font-weight="700" font-size="15" fill="#936714">Phương pháp</text>
+  <circle cx="355" cy="265" r="36" fill="#F3EBFF" stroke="#B089F8" stroke-width="4"/>
+  <text x="355" y="258" text-anchor="middle" font-family="Inter, Arial" font-weight="700" font-size="16" fill="#7157AA">Mindmap</text>
+  <text x="355" y="278" text-anchor="middle" font-family="Inter, Arial" font-weight="700" font-size="16" fill="#7157AA">nhánh màu</text>
+  <circle cx="209" cy="34" r="30" fill="#FFE7E7" stroke="#FF8A8A" stroke-width="4"/>
+  <text x="209" y="39" text-anchor="middle" font-family="Inter, Arial" font-weight="700" font-size="15" fill="#B84C4C">Ghi nhớ</text>
+</svg>
